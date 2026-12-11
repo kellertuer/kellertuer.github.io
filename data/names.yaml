@@ -163,7 +163,7 @@ people:
         title: Prof. Dr.
         url: https://www.ntnu.no/ansatte/markus.grasmair
     Martin Hanik:
-        affiliation: Zuse Insitut Berlin
+        affiliation: Zuse Institut Berlin
         name:
             bib: Hanik, M.
             full: "Martin Hanik"
@@ -400,7 +400,7 @@ people:
             bib: Prestin, J.
             short: J. Prestin
         title: "Prof. Dr."
-        url: http://www.math.uni-luebeck.de/mitarbeiter/prestin/index.php
+        url: https://www.math.uni-luebeck.de/mitarbeiter/juergen-prestin
         orcid: 0000-0001-5985-7939
     Patryk Przybysz:
         name:
